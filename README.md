@@ -5,7 +5,7 @@
 
 <p align="left">
   <a href="https://github.com/md-augustolinhares/cfm-normas/actions"><img src="https://img.shields.io/badge/Atualização_Semanal-GitHub_Actions-0284c7?style=flat-square&logo=githubactions&logoColor=white" alt="Atualização Semanal"></a>
-  <a href="PROGRESSO.md"><img src="https://img.shields.io/badge/Acervo_regulat%C3%B3rio_do_CFM-3857_Normas-10b981?style=flat-square" alt="Acervo regulatório do CFM: 3857 Normas"></a>
+  <a href="PROGRESSO.md"><img src="https://img.shields.io/badge/Acervo_regulat%C3%B3rio_do_CFM-3858_Normas-10b981?style=flat-square" alt="Acervo regulatório do CFM: 3858 Normas"></a>
   <a href="COBERTURA.md"><img src="https://img.shields.io/badge/Cobertura-100%25_de_resolu%C3%A7%C3%B5es,_pareceres_e_recomenda%C3%A7%C3%B5es-059669?style=flat-square" alt="100% de resoluções, pareceres e recomendações"></a>
   <a href="catalogo_ia_privacidade.json"><img src="https://img.shields.io/badge/Trilha_IA_&_LGPD-167_Normas-c084fc?style=flat-square" alt="Trilha IA"></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/Licen%C3%A7a-CC--BY--4.0-f59e0b?style=flat-square" alt="Licença CC-BY 4.0"></a>
@@ -219,7 +219,7 @@ cfm-normas/
 │   └── gerar_dashboard_svg.py        # Compilador do card vetorial de estatísticas
 ├── normas/
 │   ├── resolucoes/                   # 2.459 resoluções (1957 a 2026)
-│   ├── pareceres/                    # 1.384 pareceres (1957 a 2026)
+│   ├── pareceres/                    # 1.385 pareceres (1957 a 2026)
 │   └── recomendacoes/                # 14 recomendação(ões) oficial(is)
 ├── catalogo.json                     # Catálogo global indexado em tempo O(1)
 ├── catalogo_ia_privacidade.json      # Catálogo filtrado para IA, Telemedicina e LGPD

@@ -1,6 +1,6 @@
 {
-  "atualizado_em": "2026-11-09T09:14:11.642685",
-  "total_documentos": 3857,
+  "atualizado_em": "2026-12-06T12:42:24.396236",
+  "total_documentos": 3858,
   "indices_tags": {
     "responsabilidade-tecnica": [
       "CFM-RES-2473-2026",
@@ -2324,6 +2324,7 @@
       "CFM-RES-2456-2026",
       "CFM-RES-2455-2026",
       "CFM-RES-2452-2026",
+      "CFM-PAR-28-2026",
       "CFM-PAR-26-2026",
       "CFM-PAR-21-2026",
       "CFM-PAR-20-2026",
@@ -5554,9 +5555,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2473",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2473_2026.pdf",
-      "sha256_conteudo": "da4cf0461b55a149618112ebf1e8b34b90c3e6bcad25bd6a194cf6c831926cb6",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2473-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2473-2026.md"
+      "sha256_conteudo": "da4cf0461b55a149618112ebf1e8b34b90c3e6bcad25bd6a194cf6c831926cb6"
     },
     {
       "id": "CFM-RES-2472-2026",
@@ -5583,9 +5582,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2472",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2472_2026.pdf",
-      "sha256_conteudo": "abeb52a7dec71d84bf2cd742a94a7b63ea2c4aea69cd798bd468a3fcdb175043",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2472-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2472-2026.md"
+      "sha256_conteudo": "abeb52a7dec71d84bf2cd742a94a7b63ea2c4aea69cd798bd468a3fcdb175043"
     },
     {
       "id": "CFM-RES-2471-2026",
@@ -5614,9 +5611,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2471",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2471_2026.pdf",
-      "sha256_conteudo": "cc921697407a0ef84f9f1acc1748e9d35c5e8abef50f77de319aec411f073033",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2471-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2471-2026.md"
+      "sha256_conteudo": "cc921697407a0ef84f9f1acc1748e9d35c5e8abef50f77de319aec411f073033"
     },
     {
       "id": "CFM-RES-2470-2026",
@@ -5641,9 +5636,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2470",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2470_2026.pdf",
-      "sha256_conteudo": "284860da784d13aab2e8338d0c342979213d768a6092c796dd5776f3427e085a",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2470-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2470-2026.md"
+      "sha256_conteudo": "284860da784d13aab2e8338d0c342979213d768a6092c796dd5776f3427e085a"
     },
     {
       "id": "CFM-RES-2469-2026",
@@ -5670,9 +5663,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2469",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2469_2026.pdf",
-      "sha256_conteudo": "602cd1eef8b120566617e43c1037f9815d887add0c59ed0808e64ce338aca745",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2469-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2469-2026.md"
+      "sha256_conteudo": "602cd1eef8b120566617e43c1037f9815d887add0c59ed0808e64ce338aca745"
     },
     {
       "id": "CFM-RES-2468-2026",
@@ -5697,9 +5688,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2468",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2468_2026.pdf",
-      "sha256_conteudo": "53c43d74cd970a2f4321905f58328579371b569c4e2cbd4b9de3d5101822bfd8",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2468-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2468-2026.md"
+      "sha256_conteudo": "53c43d74cd970a2f4321905f58328579371b569c4e2cbd4b9de3d5101822bfd8"
     },
     {
       "id": "CFM-RES-2467-2026",
@@ -5726,9 +5715,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2467",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2467_2026.pdf",
-      "sha256_conteudo": "1809b6ce071073795d3557bc20d2392a7a4e38b847eebab0b9226a26b2f01ab2",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2467-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2467-2026.md"
+      "sha256_conteudo": "1809b6ce071073795d3557bc20d2392a7a4e38b847eebab0b9226a26b2f01ab2"
     },
     {
       "id": "CFM-RES-2466-2026",
@@ -5753,9 +5740,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2466",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2466_2026.pdf",
-      "sha256_conteudo": "f672f5e5a40bc813920bc9f296b32a24da7833cbf0ed509b0fd809e0967c7639",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2466-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2466-2026.md"
+      "sha256_conteudo": "f672f5e5a40bc813920bc9f296b32a24da7833cbf0ed509b0fd809e0967c7639"
     },
     {
       "id": "CFM-RES-2465-2026",
@@ -5778,9 +5763,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2465",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2465_2026.pdf",
-      "sha256_conteudo": "e66ee5f0c3c3a188b11da2fadca12e4775997c03f46a966aa463e891b3cc54b9",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2465-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2465-2026.md"
+      "sha256_conteudo": "e66ee5f0c3c3a188b11da2fadca12e4775997c03f46a966aa463e891b3cc54b9"
     },
     {
       "id": "CFM-RES-2464-2026",
@@ -5807,9 +5790,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2464",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2464_2026.pdf",
-      "sha256_conteudo": "c94c142142b9b3e74572188ca93456a2daec208568c690a0b5ad6f54b2c7b961",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2464-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2464-2026.md"
+      "sha256_conteudo": "c94c142142b9b3e74572188ca93456a2daec208568c690a0b5ad6f54b2c7b961"
     },
     {
       "id": "CFM-RES-2463-2026",
@@ -5835,9 +5816,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2463",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2463_2026.pdf",
-      "sha256_conteudo": "61d9da634a2379c55655526764945a32fcf531772e172b62d349784ad9251691",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2463-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2463-2026.md"
+      "sha256_conteudo": "61d9da634a2379c55655526764945a32fcf531772e172b62d349784ad9251691"
     },
     {
       "id": "CFM-RES-2462-2026",
@@ -5862,9 +5841,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2462",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2462_2026.pdf",
-      "sha256_conteudo": "b127cc4df19604c3366e7c6a51e5a6d7fc1a8e7d195a9519c66ab7366f77a2cf",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2462-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2462-2026.md"
+      "sha256_conteudo": "b127cc4df19604c3366e7c6a51e5a6d7fc1a8e7d195a9519c66ab7366f77a2cf"
     },
     {
       "id": "CFM-RES-2461-2026",
@@ -5887,9 +5864,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2461",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2461_2026.pdf",
-      "sha256_conteudo": "51e40a57dad7bf47878f76f95ffb6d341869e730cf5450062c2123cf3f83b59a",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2461-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2461-2026.md"
+      "sha256_conteudo": "51e40a57dad7bf47878f76f95ffb6d341869e730cf5450062c2123cf3f83b59a"
     },
     {
       "id": "CFM-RES-2460-2026",
@@ -5912,9 +5887,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2460",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2460_2026.pdf",
-      "sha256_conteudo": "6069f130be22a5abc95a09bb3a447537fb856ba45818f6cff7a02d11f6c1288f",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2460-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2460-2026.md"
+      "sha256_conteudo": "6069f130be22a5abc95a09bb3a447537fb856ba45818f6cff7a02d11f6c1288f"
     },
     {
       "id": "CFM-RES-2459-2026",
@@ -5937,9 +5910,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2459",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2459_2026.pdf",
-      "sha256_conteudo": "85eea52cf339c9c5569054c0d4e2e92c82cf046b935640c4c00bc44c91b4c47d",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2459-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2459-2026.md"
+      "sha256_conteudo": "85eea52cf339c9c5569054c0d4e2e92c82cf046b935640c4c00bc44c91b4c47d"
     },
     {
       "id": "CFM-RES-2458-2026",
@@ -5964,9 +5935,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2458",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2458_2026.pdf",
-      "sha256_conteudo": "36878f159dcce4189c84ad7f2fff1defce5b5f9975fdc1101eb00129168fc639",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2458-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2458-2026.md"
+      "sha256_conteudo": "36878f159dcce4189c84ad7f2fff1defce5b5f9975fdc1101eb00129168fc639"
     },
     {
       "id": "CFM-RES-2457-2026",
@@ -5992,9 +5961,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2457",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2457_2026.pdf",
-      "sha256_conteudo": "2d7cdf0f695963cfa75e7ca774bdb8532af3fc23bac76c48407dc6219efc3c62",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2457-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2457-2026.md"
+      "sha256_conteudo": "2d7cdf0f695963cfa75e7ca774bdb8532af3fc23bac76c48407dc6219efc3c62"
     },
     {
       "id": "CFM-RES-2456-2026",
@@ -6017,9 +5984,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2456",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2456_2026.pdf",
-      "sha256_conteudo": "4f73c8c28da0441a70d981b3374f8581d8e360a071c047fdd7d01b5213501e17",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2456-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2456-2026.md"
+      "sha256_conteudo": "4f73c8c28da0441a70d981b3374f8581d8e360a071c047fdd7d01b5213501e17"
     },
     {
       "id": "CFM-RES-2455-2026",
@@ -6044,9 +6009,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2455",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2455_2026.pdf",
-      "sha256_conteudo": "225f353105fade15ba1d4ad7014a940008b415d05412183152bfb2cc2173a783",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2455-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2455-2026.md"
+      "sha256_conteudo": "225f353105fade15ba1d4ad7014a940008b415d05412183152bfb2cc2173a783"
     },
     {
       "id": "CFM-RES-2454-2026",
@@ -6076,9 +6039,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2454",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2454_2026.pdf",
-      "sha256_conteudo": "029fdb98bdfecb8bc1c4dcc03e7620e0c294a8ca233f77eee7a52341c9d02563",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2454-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2454-2026.md"
+      "sha256_conteudo": "029fdb98bdfecb8bc1c4dcc03e7620e0c294a8ca233f77eee7a52341c9d02563"
     },
     {
       "id": "CFM-RES-2453-2026",
@@ -6104,9 +6065,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2453",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2453_2026.pdf",
-      "sha256_conteudo": "8b8cc3ad973f2d845300856d60995e1f6f65a4bc5dfffe0c3379d318212290b0",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2453-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2453-2026.md"
+      "sha256_conteudo": "8b8cc3ad973f2d845300856d60995e1f6f65a4bc5dfffe0c3379d318212290b0"
     },
     {
       "id": "CFM-RES-2452-2026",
@@ -6129,9 +6088,32 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/resolucoes/BR/2026/2452",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/resolucoes/BR/2026/2452_2026.pdf",
-      "sha256_conteudo": "fedd089984b5380528d8f4394993ab787a1669afd4efcfc1bb43f5f236627177",
-      "caminho_relativo": "normas/resolucoes/2026/CFM-RES-2452-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/resolucoes/2026/CFM-RES-2452-2026.md"
+      "sha256_conteudo": "fedd089984b5380528d8f4394993ab787a1669afd4efcfc1bb43f5f236627177"
+    },
+    {
+      "id": "CFM-PAR-28-2026",
+      "id_norma_cfm": "49061",
+      "orgao": "CFM",
+      "tipo": "Parecer",
+      "numero": "28",
+      "ano": "2026",
+      "data_publicacao": "30-NOV-26",
+      "status": "Vigente",
+      "revoga_ids": [],
+      "alterada_por_ids": [],
+      "ementa": "Aprova o Regimento Interno do Conselho Regional de Medicina do Estado do Paraná.",
+      "macro_tema": "Ética Médica & Deontologia",
+      "tags": [],
+      "destaques": {
+        "tem_ia": false,
+        "tem_protecao_dados": false,
+        "tem_telemedicina": false
+      },
+      "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/28",
+      "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/28_2026.pdf",
+      "sha256_conteudo": "31f66c6415bd75340af127cc57bea6768c964d7bfdc6f628d0243a1e5ba0a33a",
+      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-28-2026.md",
+      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-28-2026.md"
     },
     {
       "id": "CFM-PAR-26-2026",
@@ -6157,9 +6139,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/26",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/26_2026.pdf",
-      "sha256_conteudo": "bedf03a848ce07a4f43717d2b0d672997f67ccb00abbbdf0491c71557317fb44",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-26-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-26-2026.md"
+      "sha256_conteudo": "bedf03a848ce07a4f43717d2b0d672997f67ccb00abbbdf0491c71557317fb44"
     },
     {
       "id": "CFM-PAR-25-2026",
@@ -6185,9 +6165,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/25",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/25_2026.pdf",
-      "sha256_conteudo": "b6df040e9488c5903cbbc4aadd5a1d284be79ca7a89f28fcea6d20865b21b9f7",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-25-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-25-2026.md"
+      "sha256_conteudo": "b6df040e9488c5903cbbc4aadd5a1d284be79ca7a89f28fcea6d20865b21b9f7"
     },
     {
       "id": "CFM-PAR-24-2026",
@@ -6212,9 +6190,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/24",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/24_2026.pdf",
-      "sha256_conteudo": "6dcd435ff1fbcdab9ca2bca299d871b3d21a33c639dd205ccc3800d8c30e188c",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-24-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-24-2026.md"
+      "sha256_conteudo": "6dcd435ff1fbcdab9ca2bca299d871b3d21a33c639dd205ccc3800d8c30e188c"
     },
     {
       "id": "CFM-PAR-23-2026",
@@ -6239,9 +6215,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/23",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/23_2026.pdf",
-      "sha256_conteudo": "ee69871dc91fc2221e708ae07796710c998b955ecb0699a08994e861b9b4fdb4",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-23-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-23-2026.md"
+      "sha256_conteudo": "ee69871dc91fc2221e708ae07796710c998b955ecb0699a08994e861b9b4fdb4"
     },
     {
       "id": "CFM-PAR-22-2026",
@@ -6267,9 +6241,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/22",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/22_2026.pdf",
-      "sha256_conteudo": "b7136a0913cc564bae5df1cb2fefb2de69669c34184fdd931aea25ad5d06e646",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-22-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-22-2026.md"
+      "sha256_conteudo": "b7136a0913cc564bae5df1cb2fefb2de69669c34184fdd931aea25ad5d06e646"
     },
     {
       "id": "CFM-PAR-21-2026",
@@ -6294,9 +6266,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/21",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/21_2026.pdf",
-      "sha256_conteudo": "3fb0963f7b5c95c2f884a712bcf2248a979d5169337849ce4a32a600f3c725a0",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-21-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-21-2026.md"
+      "sha256_conteudo": "3fb0963f7b5c95c2f884a712bcf2248a979d5169337849ce4a32a600f3c725a0"
     },
     {
       "id": "CFM-PAR-20-2026",
@@ -6321,9 +6291,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/20",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/20_2026.pdf",
-      "sha256_conteudo": "c78ecd631343e822139e1668a55642648f11c26d266ccb63737ca6f7b9e7ff69",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-20-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-20-2026.md"
+      "sha256_conteudo": "c78ecd631343e822139e1668a55642648f11c26d266ccb63737ca6f7b9e7ff69"
     },
     {
       "id": "CFM-PAR-19-2026",
@@ -6349,9 +6317,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/19",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/19_2026.pdf",
-      "sha256_conteudo": "b747940ad961e17aea89203fa1608a7deed3a87966ca18d4f7087995f5ad794c",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-19-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-19-2026.md"
+      "sha256_conteudo": "b747940ad961e17aea89203fa1608a7deed3a87966ca18d4f7087995f5ad794c"
     },
     {
       "id": "CFM-PAR-18-2026",
@@ -6374,9 +6340,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/18",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/18_2026.pdf",
-      "sha256_conteudo": "f043a8ffbfe2f522abd6b6f7236ca3fe1bed070339d69cc1452f0fa6cdbdcc64",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-18-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-18-2026.md"
+      "sha256_conteudo": "f043a8ffbfe2f522abd6b6f7236ca3fe1bed070339d69cc1452f0fa6cdbdcc64"
     },
     {
       "id": "CFM-PAR-17-2026",
@@ -6399,9 +6363,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/17",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/17_2026.pdf",
-      "sha256_conteudo": "bc66313b8706b947db277b14aa8328a06dd409f94d7d6648677fd63528a4a20d",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-17-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-17-2026.md"
+      "sha256_conteudo": "bc66313b8706b947db277b14aa8328a06dd409f94d7d6648677fd63528a4a20d"
     },
     {
       "id": "CFM-PAR-16-2026",
@@ -6426,9 +6388,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/16",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/16_2026.pdf",
-      "sha256_conteudo": "1f8284f4c4f663d40ef76ba51cee4cec654945c318c87ef0e9448280b3bc9eee",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-16-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-16-2026.md"
+      "sha256_conteudo": "1f8284f4c4f663d40ef76ba51cee4cec654945c318c87ef0e9448280b3bc9eee"
     },
     {
       "id": "CFM-PAR-15-2026",
@@ -6455,9 +6415,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/15",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/15_2026.pdf",
-      "sha256_conteudo": "ba2eb0a40e191a2695fba687f44f3292eab711f1ac61d77f700630139f37b987",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-15-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-15-2026.md"
+      "sha256_conteudo": "ba2eb0a40e191a2695fba687f44f3292eab711f1ac61d77f700630139f37b987"
     },
     {
       "id": "CFM-PAR-14-2026",
@@ -6482,9 +6440,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/14",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/14_2026.pdf",
-      "sha256_conteudo": "03297019349ce328128d29ac71a63ec1ef448563c7cd1a5e789e1f04cb1a913d",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-14-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-14-2026.md"
+      "sha256_conteudo": "03297019349ce328128d29ac71a63ec1ef448563c7cd1a5e789e1f04cb1a913d"
     },
     {
       "id": "CFM-PAR-13-2026",
@@ -6509,9 +6465,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/13",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/13_2026.pdf",
-      "sha256_conteudo": "432d5b0fdeeb779c8beaba6c7b59811f00a498127f3c829f79a40f3f90931098",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-13-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-13-2026.md"
+      "sha256_conteudo": "432d5b0fdeeb779c8beaba6c7b59811f00a498127f3c829f79a40f3f90931098"
     },
     {
       "id": "CFM-PAR-12-2026",
@@ -6537,9 +6491,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/12",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/12_2026.pdf",
-      "sha256_conteudo": "3d2784ce8a4c2f956953fd7ffa5cbe5eb20e61897dab4cccd448b3a3d612c84c",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-12-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-12-2026.md"
+      "sha256_conteudo": "3d2784ce8a4c2f956953fd7ffa5cbe5eb20e61897dab4cccd448b3a3d612c84c"
     },
     {
       "id": "CFM-PAR-11-2026",
@@ -6562,9 +6514,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/11",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/11_2026.pdf",
-      "sha256_conteudo": "3e94ceb86d5864d7012bdc9de442dc4309a7965da8d38688d47250cef98e9225",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-11-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-11-2026.md"
+      "sha256_conteudo": "3e94ceb86d5864d7012bdc9de442dc4309a7965da8d38688d47250cef98e9225"
     },
     {
       "id": "CFM-PAR-10-2026",
@@ -6589,9 +6539,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/10",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/10_2026.pdf",
-      "sha256_conteudo": "e6f757807722e75e06bfb4e8f585488c7989f9bb7aa189b8e4c62658a074e752",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-10-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-10-2026.md"
+      "sha256_conteudo": "e6f757807722e75e06bfb4e8f585488c7989f9bb7aa189b8e4c62658a074e752"
     },
     {
       "id": "CFM-PAR-9-2026",
@@ -6614,9 +6562,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/9",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/9_2026.pdf",
-      "sha256_conteudo": "a16e07b5511655420ea81cbc29cae9d912a254252ab2c37f790770d9d4737f98",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-9-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-9-2026.md"
+      "sha256_conteudo": "a16e07b5511655420ea81cbc29cae9d912a254252ab2c37f790770d9d4737f98"
     },
     {
       "id": "CFM-PAR-8-2026",
@@ -6641,9 +6587,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/8",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/8_2026.pdf",
-      "sha256_conteudo": "d892fe3e666c9ace3e155cfff29503460757176d39162fe6f7aa398417447794",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-8-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-8-2026.md"
+      "sha256_conteudo": "d892fe3e666c9ace3e155cfff29503460757176d39162fe6f7aa398417447794"
     },
     {
       "id": "CFM-PAR-7-2026",
@@ -6672,9 +6616,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/7",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/7_2026.pdf",
-      "sha256_conteudo": "72de5e8f6583172ef8b10b0c5862b7d4de1f859fe627abf057675995955566e8",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-7-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-7-2026.md"
+      "sha256_conteudo": "72de5e8f6583172ef8b10b0c5862b7d4de1f859fe627abf057675995955566e8"
     },
     {
       "id": "CFM-PAR-6-2026",
@@ -6700,9 +6642,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/6",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/6_2026.pdf",
-      "sha256_conteudo": "e9633bd4391c6e71a4bf05a5f2d3584e9b9601fa10b86b9a8873df46112a649d",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-6-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-6-2026.md"
+      "sha256_conteudo": "e9633bd4391c6e71a4bf05a5f2d3584e9b9601fa10b86b9a8873df46112a649d"
     },
     {
       "id": "CFM-PAR-5-2026",
@@ -6729,9 +6669,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/5",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/5_2026.pdf",
-      "sha256_conteudo": "e74fc2e5a6cccae392908ed0a25ad4091dc76037cfd3527893ffd79d063374be",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-5-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-5-2026.md"
+      "sha256_conteudo": "e74fc2e5a6cccae392908ed0a25ad4091dc76037cfd3527893ffd79d063374be"
     },
     {
       "id": "CFM-PAR-4-2026",
@@ -6758,9 +6696,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/4",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/4_2026.pdf",
-      "sha256_conteudo": "e1a28d7e8bc6f296f2a992c1207fd080a9074302bc65aed3bea6edd9075a724c",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-4-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-4-2026.md"
+      "sha256_conteudo": "e1a28d7e8bc6f296f2a992c1207fd080a9074302bc65aed3bea6edd9075a724c"
     },
     {
       "id": "CFM-PAR-3-2026",
@@ -6783,9 +6719,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/3",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/3_2026.pdf",
-      "sha256_conteudo": "153bb8333146a825464128dfd1b7ed65ba029030e96aeee1af4b20fd036c0c74",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-3-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-3-2026.md"
+      "sha256_conteudo": "153bb8333146a825464128dfd1b7ed65ba029030e96aeee1af4b20fd036c0c74"
     },
     {
       "id": "CFM-PAR-2-2026",
@@ -6811,9 +6745,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/2",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/2_2026.pdf",
-      "sha256_conteudo": "f9b6418912967a1cbc3b62db694fb92454d5520d7a4944a4b5ae8f77491831d9",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-2-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-2-2026.md"
+      "sha256_conteudo": "f9b6418912967a1cbc3b62db694fb92454d5520d7a4944a4b5ae8f77491831d9"
     },
     {
       "id": "CFM-PAR-1-2026",
@@ -6838,9 +6770,7 @@
       },
       "url_original": "https://sistemas.cfm.org.br/normas/visualizar/pareceres/BR/2026/1",
       "url_pdf_original": "https://sistemas.cfm.org.br/normas/arquivos/pareceres/BR/2026/1_2026.pdf",
-      "sha256_conteudo": "7ec539bc1830f5f8d6a8ad7b49bba559e088c750bc79afb0dcbf512a8f40ffb9",
-      "caminho_relativo": "normas/pareceres/2026/CFM-PAR-1-2026.md",
-      "url_raw": "https://raw.githubusercontent.com/md-augustolinhares/cfm-normas/main/normas/pareceres/2026/CFM-PAR-1-2026.md"
+      "sha256_conteudo": "7ec539bc1830f5f8d6a8ad7b49bba559e088c750bc79afb0dcbf512a8f40ffb9"
     },
     {
       "id": "CFM-RES-2451-2025",
